@@ -1,0 +1,244 @@
+%-------------------------
+% Curriculum Vitae - Muhammad Kholis (GoVokasi ATS English Version)
+%-------------------------
+\documentclass[a4paper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{newtxtext,newtxmath} % Times New Roman font
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\geometry{
+  a4paper,
+  top=0.45in,
+  bottom=0.45in,
+  left=0.55in,
+  right=0.55in
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\footnotesize Page \thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{14pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule]
+\titlespacing{\section}{0pt}{8pt}{4pt}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item\vspace{1pt}
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProject}[3]{
+  \item\vspace{1pt}
+    {\small #1 \hfill \textbf{#2}}\\[1pt]
+    \small{#3}\vspace{1pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}, itemsep=2.5pt, parsep=0pt, topsep=2pt, partopsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=1pt, parsep=0pt, topsep=1.5pt, partopsep=0pt, label=\raisebox{0.25ex}{\tiny$\bullet$}]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{1.5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%---------- HEADING ----------
+\noindent
+\begin{minipage}[c]{0.16\textwidth}
+  \raggedright
+  \fbox{\includegraphics[width=2.1cm, keepaspectratio]{"file/Pas Foto.png"}}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.82\textwidth}
+  {\Huge \bfseries Muhammad Kholis} \\[6pt]
+  \small
+  \faMapMarker*\ Kota Langsa, Aceh, Indonesia \\[3pt]
+  \faGlobe\ \href{https://kholis.parzello.my.id/}{kholis.parzello.my.id} \quad | \quad
+  \faGithub\ \href{https://github.com/TissuGalon}{github.com/TissuGalon} \quad | \quad
+  \faLinkedin\ \href{https://www.linkedin.com/in/muhammad-kholis-51ba57195/}{linkedin.com/in/muhammad-kholis-51ba57195}
+\end{minipage}
+\vspace{2pt}
+
+%---------- SUMMARY ----------
+\section{Summary}
+\small
+Informatics Engineering graduate from Politeknik Negeri Lhokseumawe (GPA 3.54/4.00) with hands-on experience building web and mobile applications since 2022. Proficient in Flutter, Next.js, React, Golang, Firebase, and Supabase, with a strong background in UI/UX and graphic design. Passionate about crafting clean, user-centered interfaces and delivering reliable, end-to-end digital solutions across freelance, internship, and organizational projects.
+
+%---------- SKILLS ----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0in, label={}, nosep]
+  \small\item{
+    \textbf{Programming Languages}{: Dart, JavaScript, Go (Golang), PHP, Python, HTML/CSS} \\[2pt]
+    \textbf{Frameworks \& Libraries}{: Flutter, Next.js, React, Tailwind CSS} \\[2pt]
+    \textbf{Backend \& Databases}{: Firebase, Supabase, PostgreSQL, SQLite, SQL, NoSQL} \\[2pt]
+    \textbf{Tools \& Design}{: Figma, Android Studio, GitHub, Adobe Photoshop, Blender, Canva} \\[2pt]
+    \textbf{Soft Skills}{: Critical Thinking, Teamwork, Communication, Problem Solving}
+  }
+\end{itemize}
+
+%---------- EXPERIENCE ----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Fullstack Developer}{Apr 2026 -- Sep 2026}
+    {Tapugha Tech}{Remote}
+    \resumeItemListStart
+      \resumeItem{Developed scalable web applications utilizing Golang for backend services and Next.js for frontend.}
+      \resumeItem{Built and maintained cross-platform mobile applications using Flutter.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Mobile Developer Intern}{Aug 2025 -- Jan 2026}
+    {Dinas Komunikasi, Informatika dan Persandian Aceh}{Banda Aceh, Indonesia}
+    \resumeItemListStart
+      \resumeItem{Developed the ``Pentest Mobile'' application for monitoring and managing penetration testing results for provincial government digital services.}
+      \resumeItem{Implemented application UI, authentication workflows, database management, and reporting features using Flutter and Firebase.}
+      \resumeItem{Collaborated with the internal IT team to deliver functional, secure, and user-friendly government applications.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Freelance Full Stack \& Mobile Developer}{2022 -- Present}
+    {Self-employed}{Remote}
+    \resumeItemListStart
+      \resumeItem{Delivered end-to-end web and mobile applications for multiple clients, from UI/UX prototyping in Figma to backend integration and deployment.}
+      \resumeItem{Built production systems including Point of Sale (POS), Enterprise Resource Planning (ERP), and personal finance applications.}
+      \resumeItem{Worked with modern tech stacks including Next.js, React, Flutter, Firebase, Supabase, and PostgreSQL.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Graphic Designer Intern}{Feb 2021 -- Apr 2021}
+    {PT PLN (Persero) UP3 Langsa}{Kota Langsa, Indonesia}
+    \resumeItemListStart
+      \resumeItem{Designed official employee identification cards using Adobe Photoshop.}
+      \resumeItem{Supported corporate visual communication and graphic design needs throughout the internship.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%---------- PROJECTS ----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+  \resumeProject
+    {\href{https://play.google.com/store/apps/details?id=com.parzello.pos_mobile&pcampaignid=web_share}{\textbf{ZelloPOS -- MSME POS System}} $|$ \emph{Flutter, Next.js, Supabase}}{Google Play Store \& Web}
+    {Cross-platform Point of Sale (POS) system designed for MSMEs, featuring real-time inventory tracking, secure transaction processing, and unified multi-platform synchronization. Published on Google Play Store.}
+
+  \resumeProject
+    {\textbf{PT Semadam ERP System} $|$ \emph{Next.js, Supabase}}{Web}
+    {Enterprise Resource Planning (ERP) web system for PT Semadam to streamline core business operations, featuring integrated modules for inventory, transactions, and reporting with role-based access control (RBAC).}
+
+  \resumeProject
+    {\textbf{Ticzy -- Money Tracker App} $|$ \emph{Flutter, Firebase, SQLite, Supabase}}{Mobile}
+    {Personal finance tracker featuring transaction logging, expense categorization, monthly budget controls, offline-first local storage via SQLite with cloud synchronization, and interactive financial analytics.}
+
+  \resumeProject
+    {\href{https://www.parzello.my.id/}{\textbf{Parzello Website}} $|$ \emph{Next.js, Tailwind CSS}}{Web}
+    {Official website for Parzello digital agency featuring a modern, responsive, and clean UI design.}
+
+  \resumeProject
+    {\href{https://ukmpolicy.org/}{\textbf{UKM POLICY Website}} $|$ \emph{Next.js, Tailwind CSS}}{Web}
+    {Official responsive website for the Polytechnic Linux Community (UKM POLICY) with dynamic content management.}
+
+  \resumeProject
+    {\textbf{Centrepoint -- UKM POLICY} $|$ \emph{Flutter, Firebase}}{Mobile}
+    {Mobile attendance and community management application developed for the POLICY organization at Politeknik Negeri Lhokseumawe.}
+
+\resumeSubHeadingListEnd
+
+%---------- EDUCATION ----------
+\newpage
+\section{Education}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Politeknik Negeri Lhokseumawe}{2022 -- 2026}
+    {Informatics Engineering (Teknik Informatika)}{GPA: 3.54 / 4.00}
+
+  \resumeSubheading
+    {SMK Negeri 2 Kota Langsa}{2019 -- 2022}
+    {Software Engineering (Rekayasa Perangkat Lunak)}{Final Score: 84.81}
+
+\resumeSubHeadingListEnd
+
+%---------- ACHIEVEMENTS ----------
+\section{Achievements \& Certifications}
+\resumeSubHeadingListStart
+
+  \resumeProject
+    {\textbf{Finalist -- UI/UX, Computer Multi-Challenge Day 2025} $|$ \emph{Universitas Syiah Kuala}}{Nov 2025}
+    {Competed in the UI/UX design category at a national-level multi-challenge informatics competition.}
+
+  \resumeProject
+    {\textbf{Finalist -- Hackathon KMIPN VI} $|$ \emph{Politeknik Negeri Jakarta}}{Mar 2024}
+    {Finalist in the National Polytechnic Informatics Competition (KMIPN) VI. Credential No. 1232/PL3/KM.05/03/2024.}
+
+\resumeSubHeadingListEnd
+
+%---------- ORGANIZATIONAL & COMMITTEE EXPERIENCE ----------
+\section{Organizational \& Committee Experience}
+\resumeSubHeadingListStart
+
+  \resumeProject
+    {\textbf{Head of Programming Division -- UKM POLICY (Linux Community)} $|$ \emph{Politeknik Negeri Lhokseumawe}}{2023 -- 2024}
+    {Initiated and led the \emph{UKM POLICY Website Redevelopment} and \emph{Digitalization} programs, delivering the Centrepoint mobile app and official web platform.}
+
+  \resumeProject
+    {\textbf{Digihub Division Member -- Komit PNL} $|$ \emph{Politeknik Negeri Lhokseumawe}}{2024 -- 2025}
+    {Designed and delivered creative visual assets and digital publication materials to support organizational branding and campus events.}
+
+  \resumeProject
+    {\textbf{Head of Publication \& Documentation (PUBDOK) -- Cyberday UKM POLICY} $|$ \emph{Politeknik Negeri Lhokseumawe}}{2023}
+    {Led publication design including event banners and posters, and managed event documentation video editing.}
+
+  \resumeProject
+    {\textbf{Publication \& Documentation (PUBDOK) Member -- Festival Technology Policy (FTP)} $|$ \emph{Politeknik Negeri Lhokseumawe}}{2023}
+    {Designed promotional event posters, operated event documentation camera, and edited highlight videos.}
+
+\resumeSubHeadingListEnd
+
+%---------- LANGUAGES ----------
+\section{Languages}
+\begin{itemize}[leftmargin=0in, label={}, nosep]
+  \small\item{
+    \textbf{Indonesian}{: Native} \quad | \quad
+    \textbf{English}{: A1 -- Beginner}
+  }
+\end{itemize}
+
+%-------------------------------------------
+\end{document}
